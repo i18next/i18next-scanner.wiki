@@ -1,4 +1,4 @@
-### React Integration
+### React
 An example of resource file:
 ```json
 {           
@@ -26,7 +26,7 @@ class App extends React.Component {
 }
 ```
 
-### Gettext Style Integration
+### Gettext Style I18n
 
 First, you have to upgrade i18next to v2.1.0 at least to support the <strong>Key Based Fallback</strong> feature.
 
@@ -81,7 +81,7 @@ gulp.src(src)
     .pipe(dest);
 ```
 
-### Handlebars Integration
+### Handlebars
 
 Here is an example of what our template file might look like:
 
