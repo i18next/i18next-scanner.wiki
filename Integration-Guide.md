@@ -41,7 +41,7 @@ _t("text" + str); // skip run-time variables
 
 The content can be parsed using the parser API:
 ```javascript
-parser.parseCode(content, options = {}, customHandler = null)
+parser.parseFuncFromString(content, options = {}, customHandler = null)
 ```
 
 The code might look like this:
