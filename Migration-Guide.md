@@ -61,7 +61,7 @@
 }
 ```
 
-### API Changes from v0.x to 1.0
+### API Changes from v0.x to v1.0
 * Renamed `parser.parse(key, defaultValue)` to `parser.set(key, defaultValue)` for custom processing
 * Added the following methods:
   - parser.parseFuncFromString(content, [options], [callback])
