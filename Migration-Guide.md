@@ -20,6 +20,18 @@ v0.x
 ```
 
 v1.0
+
+* Changed `interpolationPrefix` to `interpolation.prefix`
+* Changed `interpolationSuffix` to `interpolation.suffix`
+* Changed `ns.namespaces` to `ns`
+* Changed `ns.defaultNs` to `defaultNs`
+* Changed `resGetPath` to `resource.loadPath`
+* Changed `resSetPath` to `resource.savePath`
+* Renamed `nsseparator` to `nsSeparator`
+* Renamed `keyseparator` to `keySeparator`
+* Added `func` for parsing translation function
+* Added `attr` for parsing HTML attribute
+
 ```js
 {
     debug: false,
