@@ -62,6 +62,7 @@
 ```
 
 ### API Changes from v0.x to v1.0
+* The `parser.parseHashArguments` function is no longer included. You can copy sample code from [here](https://github.com/i18next/i18next-scanner/blob/dev/test/utils/transform.js#L25).
 * Renamed `parser.parse(key, defaultValue)` to `parser.set(key, defaultValue)` for custom processing
 * Added the following methods:
   - parser.parseFuncFromString(content, [options], [callback])
