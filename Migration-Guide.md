@@ -1,5 +1,5 @@
 ### Default Options
-v0.x
+**v0.x**
 ```js
 {
     debug: false,
@@ -19,8 +19,8 @@ v0.x
 }
 ```
 
-v1.0
-
+**v1.0**
+* Change the default value of interpolation prefix/suffix from `__` to `{{` and `}}`
 * Changed `interpolationPrefix` to `interpolation.prefix`
 * Changed `interpolationSuffix` to `interpolation.suffix`
 * Changed `ns.namespaces` to `ns`
@@ -61,4 +61,11 @@ v1.0
 }
 ```
 
-### API Interface
+### API Changes from v0.x to 1.0
+* Renamed `parser.parse(key, defaultValue)` to `parser.set(key, defaultValue)` for custom processing
+* Added the following methods:
+  - parser.parseFuncFromString(content, [options], [callback])
+  - parser.parseAttrFromString(content, [options], [callback])
+  - parser.set(key, [defaultValue])
+  - parser.get([key], [options])
+  - parser.toJSON([options])
