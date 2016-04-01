@@ -147,7 +147,8 @@ var handlebarsHelper = function(context, options) {
     options = options || {};
     options.hash = options.hash || {};
 
-    var opts = i18n.functions.extend({ defaultValue: defaultValue }, options.hash);
+    var opts = options.hash;
+    opts.defaultValue = defaultValue;
     var defaultKey = options.hash.defaultKey;
     var result;
 
