@@ -55,7 +55,7 @@
     nsSeparator: ':',
     keySeparator: '.',
     interpolation: {
-        pefix: '{{',
+        prefix: '{{',
         suffix: '}}'
     }
 }
